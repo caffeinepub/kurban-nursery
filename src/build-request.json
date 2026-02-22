@@ -1,0 +1,231 @@
+{
+  "kind": "build_request",
+  "title": "Build Kurban Nursery E-commerce Platform",
+  "projectName": "Kurban Nursery",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a business profile page displaying nursery name 'Kurban Nursery', owner name 'KURBAN', address 'CHILKANA ROAD BARTHAKAYASTH PATHER', Google Maps integration for location 'CHILKANA SULTANPUR', contact numbers (9761265432, 9719976936, 9719976874), and email 'kurban.nursery'",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Nursery ka Naam: Kurban Nursery",
+          "Maalik ka Naam: [KURBAN]",
+          "Address: [CHILKANA ROAD BARTHAKAYASTH PATHER]",
+          "GOOGLE MAP[CHILKANA SULTANPUR]",
+          "Contact Number: [ 9761265432 , 9719976936, 9719976874]",
+          "Email Address: [kurban.nursery]"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Business profile page displays all nursery information clearly",
+        "Google Maps shows the location for CHILKANA SULTANPUR",
+        "All three contact numbers are visible and formatted",
+        "Email address is displayed"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement product catalog with four categories: Flowering Plants (examples: Rose, Marigold), Fruit Plants (examples: Mango, Lemon, Guava), Indoor/Show Plants (examples: Money Plant, Snake Plant), and Pots & Fertilizers (examples: Soil, Organic manure, Plastic/Clay pots)",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Phoolon wale Paudhe (Flowering Plants): [Jaise: Gulaab, Gainda, etc.]",
+          "Phal wale Paudhe (Fruit Plants): [Jaise: Aam, Nimbu, Amrood]",
+          "Indoors/Show Plants: [Jaise: Money Plant, Snake Plant]",
+          "Ghamle aur Khaad (Pots & Fertilizers): [Mitti, Gobar khaad, Plastic/Mitti ke ghamle]"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Product catalog shows all four categories distinctly",
+        "Each category contains appropriate example products",
+        "Products are stored in backend with category classification",
+        "Category navigation works smoothly in the frontend"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create customer order form collecting customer name, mobile number, delivery address, landmark (nearby famous place), and pin code",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Customer ka Naam:",
+          "Mobile Number:",
+          "Delivery ka Pata (Address):",
+          "Landmark: [Ghar ke paas ki mashhoor jagah]",
+          "Pin Code:"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Order form captures all five required fields",
+        "Form validates mobile number format",
+        "Form validates pin code format",
+        "Order data is stored in backend",
+        "Landmark field includes helpful placeholder text about nearby famous places"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Implement search functionality allowing customers to find specific plants by name or category",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Search Bar: Taaki customer kisi khaas paudhe ko dhoond sake."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Search bar is prominently displayed",
+        "Search returns relevant plant results by name",
+        "Search works across all product categories",
+        "Search results display instantly as user types"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Build add to cart feature enabling customers to save selected plants before checkout",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Add to Cart: Pasandida paudhon ko save karne ke liye."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Each product has an 'Add to Cart' button",
+        "Cart persists items as user browses",
+        "Cart shows total item count",
+        "Users can view and modify cart contents before ordering"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Create order tracking system showing delivery status and estimated arrival time for customer orders",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Order Tracking: Customer dekh sake ki unka paudha kab tak ghar pahunchega."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Customers can view current order status",
+        "System displays estimated delivery time",
+        "Order status updates are visible (pending, confirmed, out for delivery, delivered)",
+        "Tracking is accessible via order ID or customer mobile number"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Add plant care tips for each product showing water requirements and sunlight needs",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Plant Care Tips: Har paudhe ke saath usme paani aur dhoop kitni chahiye, uski jaankari."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Each plant product displays care instructions",
+        "Care tips include water frequency requirements",
+        "Care tips include sunlight exposure needs",
+        "Care information is easily readable on product detail pages"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Implement payment methods supporting Cash on Delivery (COD) and UPI payments (GPay/PhonePe)",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Payment Methods: [Cash on Delivery (COD), UPI (GPay/PhonePe), ya dono]"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Checkout shows both COD and UPI payment options",
+        "Customers can select preferred payment method",
+        "UPI integration supports GPay and PhonePe",
+        "Payment method selection is stored with order"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Configure delivery charges system: free delivery within 5km radius, ₹50 charge beyond 5km",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Delivery Charges: [Jaise: 5km tak free, uske baad ₹50 extra]"
+        ]
+      },
+      "acceptanceCriteria": [
+        "System calculates delivery charges based on distance",
+        "Orders within 5km show free delivery",
+        "Orders beyond 5km add ₹50 to total",
+        "Delivery charge is clearly displayed before checkout confirmation"
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Design a natural, earthy visual theme with green tones, botanical imagery, and organic layouts that reflects a nursery business selling plants and gardening supplies",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Color palette uses natural green and earth tones",
+        "Typography is clean and readable",
+        "Layout incorporates botanical/garden aesthetic",
+        "Design feels cohesive across all pages"
+      ]
+    }
+  ],
+  "constraints": [
+    "Use exact business details provided: nursery name, owner name, address, contact numbers, and email",
+    "Google Maps integration must point to CHILKANA SULTANPUR location",
+    "Delivery charge calculation must use 5km as the free delivery threshold with ₹50 beyond"
+  ],
+  "nonGoals": [
+    "Multi-vendor marketplace features",
+    "Inventory management system for nursery staff",
+    "Customer review and rating system",
+    "Automated watering reminders or notifications",
+    "Social media integration"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Nursery logo with botanical elements and green color scheme (nursery-logo.dim_256x256.png)",
+      "Hero banner image showing variety of plants in a nursery setting (hero-banner.dim_1200x400.png)",
+      "Icon for Flowering Plants category showing colorful blooms (category-flowering.dim_128x128.png)",
+      "Icon for Fruit Plants category showing fruits on tree (category-fruit.dim_128x128.png)",
+      "Icon for Indoor Plants category showing decorative houseplant (category-indoor.dim_128x128.png)",
+      "Icon for Pots & Fertilizers category showing gardening supplies (category-pots.dim_128x128.png)"
+    ],
+    "edits": []
+  }
+}

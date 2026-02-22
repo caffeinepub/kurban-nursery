@@ -1,0 +1,211 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-business-profile-page-displaying-nursery-name-kurban-nursery-owner-name-kurban-address-chilkana-road-barthakayasth-pather-google-maps-integration-for-location-chilkana-sultanpur-contact-numbers-9761265432-9719976936-9719976874-and-email-kurban-nursery",
+      "featureTitle": "Create a business profile page displaying nursery name 'Kurban Nursery', owner name 'KURBAN', address 'CHILKANA ROAD BARTHAKAYASTH PATHER', Google Maps integration for location 'CHILKANA SULTANPUR', contact numbers (9761265432, 9719976936, 9719976874), and email 'kurban.nursery'",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/AboutPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-product-catalog-with-four-categories-flowering-plants-examples-rose-marigold-fruit-plants-examples-mango-lemon-guava-indoor-show-plants-examples-money-plant-snake-plant-and-pots-fertilizers-examples-soil-organic-manure-plastic-clay-pots",
+      "featureTitle": "Implement product catalog with four categories: Flowering Plants (examples: Rose, Marigold), Fruit Plants (examples: Mango, Lemon, Guava), Indoor/Show Plants (examples: Money Plant, Snake Plant), and Pots & Fertilizers (examples: Soil, Organic manure, Plastic/Clay pots)",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/CategoryFilter.tsx",
+        "frontend/src/components/ProductCard.tsx",
+        "frontend/src/pages/ProductsPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-customer-order-form-collecting-customer-name-mobile-number-delivery-address-landmark-nearby-famous-place-and-pin-code",
+      "featureTitle": "Create customer order form collecting customer name, mobile number, delivery address, landmark (nearby famous place), and pin code",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/OrderForm.tsx",
+        "frontend/src/pages/CheckoutPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-search-functionality-allowing-customers-to-find-specific-plants-by-name-or-category",
+      "featureTitle": "Implement search functionality allowing customers to find specific plants by name or category",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/SearchBar.tsx",
+        "frontend/src/pages/SearchResultsPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-add-to-cart-feature-enabling-customers-to-save-selected-plants-before-checkout",
+      "featureTitle": "Build add to cart feature enabling customers to save selected plants before checkout",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/CartButton.tsx",
+        "frontend/src/components/ProductCard.tsx",
+        "frontend/src/hooks/useCart.ts",
+        "frontend/src/pages/CartPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-order-tracking-system-showing-delivery-status-and-estimated-arrival-time-for-customer-orders",
+      "featureTitle": "Create order tracking system showing delivery status and estimated arrival time for customer orders",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/OrderStatusDisplay.tsx",
+        "frontend/src/pages/OrderConfirmationPage.tsx",
+        "frontend/src/pages/OrderTrackingPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-plant-care-tips-for-each-product-showing-water-requirements-and-sunlight-needs",
+      "featureTitle": "Add plant care tips for each product showing water requirements and sunlight needs",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/PlantCareInfo.tsx",
+        "frontend/src/components/ProductCard.tsx",
+        "frontend/src/pages/ProductDetailPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-payment-methods-supporting-cash-on-delivery-cod-and-upi-payments-gpay-phonepe",
+      "featureTitle": "Implement payment methods supporting Cash on Delivery (COD) and UPI payments (GPay/PhonePe)",
+      "files": [
+        "frontend/src/components/PaymentMethodSelector.tsx",
+        "frontend/src/pages/CheckoutPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-configure-delivery-charges-system-free-delivery-within-5km-radius-50-charge-beyond-5km",
+      "featureTitle": "Configure delivery charges system: free delivery within 5km radius, ₹50 charge beyond 5km",
+      "files": [
+        "frontend/src/components/DeliveryChargeDisplay.tsx",
+        "frontend/src/pages/CartPage.tsx",
+        "frontend/src/pages/CheckoutPage.tsx",
+        "frontend/src/utils/deliveryCalculator.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-design-a-natural-earthy-visual-theme-with-green-tones-botanical-imagery-and-organic-layouts-that-reflects-a-nursery-business-selling-plants-and-gardening-supplies",
+      "featureTitle": "Design a natural, earthy visual theme with green tones, botanical imagery, and organic layouts that reflects a nursery business selling plants and gardening supplies",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Layout.tsx",
+        "frontend/src/index.css",
+        "frontend/src/pages/HomePage.tsx",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

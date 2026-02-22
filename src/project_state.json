@@ -1,0 +1,156 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "E-commerce app for Kurban Nursery - a plant nursery business selling flowering plants, fruit plants, indoor plants, pots, and fertilizers with delivery services",
+  "architectural_notes": [
+    "E-commerce platform for plant nursery business",
+    "Google Maps integration required for location display",
+    "Shopping cart and checkout flow needed",
+    "Distance-based delivery charge calculation system"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Nursery logo with botanical elements and green color scheme (nursery-logo.dim_256x256.png)\n- Hero banner image showing variety of plants in a nursery setting (hero-banner.dim_1200x400.png)\n- Icon for Flowering Plants category showing colorful blooms (category-flowering.dim_128x128.png)\n- Icon for Fruit Plants category showing fruits on tree (category-fruit.dim_128x128.png)\n- Icon for Indoor Plants category showing decorative houseplant (category-indoor.dim_128x128.png)\n- Icon for Pots & Fertilizers category showing gardening supplies (category-pots.dim_128x128.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-business-profile-page-displaying-nursery-name-kurban-nursery-owner-name-kurban-address-chilkana-road-barthakayasth-pather-google-maps-integration-for-location-chilkana-sultanpur-contact-numbers-9761265432-9719976936-9719976874-and-email-kurban-nursery",
+      "title": "Create a business profile page displaying nursery name 'Kurban Nursery', owner name 'KURBAN', address 'CHILKANA ROAD BARTHAKAYASTH PATHER', Google Maps integration for location 'CHILKANA SULTANPUR', contact numbers (9761265432, 9719976936, 9719976874), and email 'kurban.nursery'",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-product-catalog-with-four-categories-flowering-plants-examples-rose-marigold-fruit-plants-examples-mango-lemon-guava-indoor-show-plants-examples-money-plant-snake-plant-and-pots-fertilizers-examples-soil-organic-manure-plastic-clay-pots",
+      "title": "Implement product catalog with four categories: Flowering Plants (examples: Rose, Marigold), Fruit Plants (examples: Mango, Lemon, Guava), Indoor/Show Plants (examples: Money Plant, Snake Plant), and Pots & Fertilizers (examples: Soil, Organic manure, Plastic/Clay pots)",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-customer-order-form-collecting-customer-name-mobile-number-delivery-address-landmark-nearby-famous-place-and-pin-code",
+      "title": "Create customer order form collecting customer name, mobile number, delivery address, landmark (nearby famous place), and pin code",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-search-functionality-allowing-customers-to-find-specific-plants-by-name-or-category",
+      "title": "Implement search functionality allowing customers to find specific plants by name or category",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-add-to-cart-feature-enabling-customers-to-save-selected-plants-before-checkout",
+      "title": "Build add to cart feature enabling customers to save selected plants before checkout",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-order-tracking-system-showing-delivery-status-and-estimated-arrival-time-for-customer-orders",
+      "title": "Create order tracking system showing delivery status and estimated arrival time for customer orders",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-plant-care-tips-for-each-product-showing-water-requirements-and-sunlight-needs",
+      "title": "Add plant care tips for each product showing water requirements and sunlight needs",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-payment-methods-supporting-cash-on-delivery-cod-and-upi-payments-gpay-phonepe",
+      "title": "Implement payment methods supporting Cash on Delivery (COD) and UPI payments (GPay/PhonePe)",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-configure-delivery-charges-system-free-delivery-within-5km-radius-50-charge-beyond-5km",
+      "title": "Configure delivery charges system: free delivery within 5km radius, ₹50 charge beyond 5km",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-a-natural-earthy-visual-theme-with-green-tones-botanical-imagery-and-organic-layouts-that-reflects-a-nursery-business-selling-plants-and-gardening-supplies",
+      "title": "Design a natural, earthy visual theme with green tones, botanical imagery, and organic layouts that reflects a nursery business selling plants and gardening supplies",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Business profile page showing nursery name, owner, address, Google Maps integration, contact numbers, and email",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Product catalog with categories: Flowering Plants, Fruit Plants, Indoor/Show Plants, Pots & Fertilizers",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Customer order form collecting name, mobile, delivery address, landmark, and pin code",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Search functionality to find specific plants",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Add to cart feature for saving selected plants",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Order tracking system to show delivery status and estimated arrival",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Plant care tips for each plant including water and sunlight requirements",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Payment methods: Cash on Delivery and UPI (GPay/PhonePe)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Delivery charges system: free within 5km, ₹50 beyond 5km",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Kurban Nursery",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

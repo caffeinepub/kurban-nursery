@@ -1,0 +1,311 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Kurban Nursery E-commerce Platform Frontend Implementation",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create business profile page displaying nursery information, Google Maps location, contact details, and email",
+      "acceptanceCriteria": [
+        "Business profile page displays all nursery information clearly",
+        "Google Maps shows the location for CHILKANA SULTANPUR",
+        "All three contact numbers are visible and formatted",
+        "Email address is displayed"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/AboutPage.tsx",
+          "operation": "create",
+          "description": "Create business profile page displaying nursery name 'Kurban Nursery', owner name 'KURBAN', address 'CHILKANA ROAD BARTHAKAYASTH PATHER', embedded Google Maps for 'CHILKANA SULTANPUR', contact numbers (9761265432, 9719976936, 9719976874), and email 'kurban.nursery'. Use the generated nursery-logo asset from frontend/public/assets/generated/nursery-logo.dim_256x256.png."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for /about page linking to AboutPage component and include navigation link in the app header or menu."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Implement product catalog with four categories: Flowering Plants, Fruit Plants, Indoor/Show Plants, and Pots & Fertilizers",
+      "acceptanceCriteria": [
+        "Product catalog shows all four categories distinctly",
+        "Each category contains appropriate example products",
+        "Category navigation works smoothly in the frontend"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/ProductsPage.tsx",
+          "operation": "create",
+          "description": "Create products catalog page that displays all four categories (Flowering Plants, Fruit Plants, Indoor/Show Plants, Pots & Fertilizers) using the backend getProductsByCategory method. Use generated category icons from frontend/public/assets/generated/category-flowering.dim_128x128.png, frontend/public/assets/generated/category-fruit.dim_128x128.png, frontend/public/assets/generated/category-indoor.dim_128x128.png, and frontend/public/assets/generated/category-pots.dim_128x128.png. Include category navigation and product grid layout."
+        },
+        {
+          "path": "frontend/src/components/ProductCard.tsx",
+          "operation": "create",
+          "description": "Create reusable ProductCard component that displays product name, category, price, stock availability, and an 'Add to Cart' button. Component receives Product type from backend interface."
+        },
+        {
+          "path": "frontend/src/components/CategoryFilter.tsx",
+          "operation": "create",
+          "description": "Create CategoryFilter component allowing users to filter products by category using the Category enum from backend interface. Display category icons and names."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for /products page linking to ProductsPage component and include navigation link in the app header or menu."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Create customer order form collecting name, mobile, address, landmark, and pin code",
+      "acceptanceCriteria": [
+        "Order form captures all five required fields",
+        "Form validates mobile number format",
+        "Form validates pin code format",
+        "Landmark field includes helpful placeholder text about nearby famous places"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/CheckoutPage.tsx",
+          "operation": "create",
+          "description": "Create checkout page with order form collecting customer name, mobile number, delivery address, landmark (with placeholder 'Ghar ke paas ki mashhoor jagah'), and pin code. Implement validation for mobile number (10 digits) and pin code (6 digits) formats. Call backend placeOrder method with form data and selected payment method."
+        },
+        {
+          "path": "frontend/src/components/OrderForm.tsx",
+          "operation": "create",
+          "description": "Create OrderForm component with controlled inputs for all five fields (name, mobile, address, landmark, pin code). Include inline validation feedback and use shadcn/ui form components."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for /checkout page linking to CheckoutPage component. This route should be accessible from the cart view."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Implement search functionality for finding plants by name or category",
+      "acceptanceCriteria": [
+        "Search bar is prominently displayed",
+        "Search returns relevant plant results by name",
+        "Search works across all product categories",
+        "Search results display instantly as user types"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/SearchBar.tsx",
+          "operation": "create",
+          "description": "Create SearchBar component that calls backend searchProducts method with user input. Implement debounced search to display results as user types. Use shadcn/ui input component for styling."
+        },
+        {
+          "path": "frontend/src/pages/SearchResultsPage.tsx",
+          "operation": "create",
+          "description": "Create search results page displaying products returned from backend searchProducts method. Show results in grid layout using ProductCard component. Handle empty results state."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add SearchBar component to app header/navigation and add route for /search page linking to SearchResultsPage component."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Build add to cart feature for saving selected plants before checkout",
+      "acceptanceCriteria": [
+        "Each product has an 'Add to Cart' button",
+        "Cart persists items as user browses",
+        "Cart shows total item count",
+        "Users can view and modify cart contents before ordering"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/CartPage.tsx",
+          "operation": "create",
+          "description": "Create cart page that calls backend viewCart method to display CartItem array. Show product details, quantities, individual prices, and total price. Include buttons to proceed to checkout and continue shopping."
+        },
+        {
+          "path": "frontend/src/components/CartButton.tsx",
+          "operation": "create",
+          "description": "Create CartButton component for app header showing cart icon with item count badge. Clicking navigates to CartPage. Fetch cart count from backend viewCart method."
+        },
+        {
+          "path": "frontend/src/hooks/useCart.ts",
+          "operation": "create",
+          "description": "Create useCart hook that wraps backend addToCart and viewCart methods. Provide functions to add items, fetch cart data, and calculate total item count. Handle loading and error states."
+        },
+        {
+          "path": "frontend/src/components/ProductCard.tsx",
+          "operation": "modify",
+          "description": "Add 'Add to Cart' button to ProductCard component that calls backend addToCart method with productId and quantity. Show success feedback after adding."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add CartButton component to app header and add route for /cart page linking to CartPage component."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Create order tracking system showing delivery status and estimated arrival time",
+      "acceptanceCriteria": [
+        "Customers can view current order status",
+        "System displays estimated delivery time",
+        "Order status updates are visible (pending, confirmed, out for delivery, delivered)",
+        "Tracking is accessible via order ID or customer mobile number"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/OrderTrackingPage.tsx",
+          "operation": "create",
+          "description": "Create order tracking page with input field for order ID. Call backend trackOrder method to fetch and display order status string. Show status with visual indicators for different stages (pending, confirmed, out for delivery, delivered)."
+        },
+        {
+          "path": "frontend/src/components/OrderStatusDisplay.tsx",
+          "operation": "create",
+          "description": "Create OrderStatusDisplay component that visualizes order status with progress indicator. Parse status string from backend and display current stage with estimated delivery information."
+        },
+        {
+          "path": "frontend/src/pages/OrderConfirmationPage.tsx",
+          "operation": "create",
+          "description": "Create order confirmation page displayed after successful checkout. Show order ID, summary of items ordered, and link to track order status using OrderTrackingPage."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add routes for /track-order page (OrderTrackingPage) and /order-confirmation/:orderId page (OrderConfirmationPage). Include navigation link for order tracking in app menu."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Add plant care tips showing water requirements and sunlight needs for each product",
+      "acceptanceCriteria": [
+        "Each plant product displays care instructions",
+        "Care tips include water frequency requirements",
+        "Care tips include sunlight exposure needs",
+        "Care information is easily readable on product detail pages"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/ProductDetailPage.tsx",
+          "operation": "create",
+          "description": "Create product detail page displaying full product information including name, description, price, category, stock, and care tips (water, sunlight, careTips fields from Product interface). Call backend getPlantCareTips method for additional care information."
+        },
+        {
+          "path": "frontend/src/components/PlantCareInfo.tsx",
+          "operation": "create",
+          "description": "Create PlantCareInfo component that displays water and sunlight requirements with icons and formatted text. Receives water, sunlight, and careTips strings from Product interface."
+        },
+        {
+          "path": "frontend/src/components/ProductCard.tsx",
+          "operation": "modify",
+          "description": "Add link or button to ProductCard that navigates to ProductDetailPage for viewing full care tips and product information."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for /product/:productId page linking to ProductDetailPage component."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Implement payment methods supporting Cash on Delivery and UPI payments",
+      "acceptanceCriteria": [
+        "Checkout shows both COD and UPI payment options",
+        "Customers can select preferred payment method",
+        "UPI integration supports GPay and PhonePe",
+        "Payment method selection is stored with order"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/PaymentMethodSelector.tsx",
+          "operation": "create",
+          "description": "Create PaymentMethodSelector component displaying radio buttons or cards for Cash on Delivery (COD) and UPI payment options. For UPI, show GPay and PhonePe icons. Selected payment method is passed to backend placeOrder method."
+        },
+        {
+          "path": "frontend/src/pages/CheckoutPage.tsx",
+          "operation": "modify",
+          "description": "Integrate PaymentMethodSelector component into checkout flow. Ensure selected payment method is included when calling backend placeOrder method with order details."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Configure delivery charges: free within 5km, ₹50 beyond 5km",
+      "acceptanceCriteria": [
+        "System calculates delivery charges based on distance",
+        "Orders within 5km show free delivery",
+        "Orders beyond 5km add ₹50 to total",
+        "Delivery charge is clearly displayed before checkout confirmation"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/utils/deliveryCalculator.ts",
+          "operation": "create",
+          "description": "Create utility function that calculates delivery charges based on distance. Return 0 for distances within 5km and 50 for distances beyond 5km. Accept distance parameter (can be calculated from pin code or user input)."
+        },
+        {
+          "path": "frontend/src/components/DeliveryChargeDisplay.tsx",
+          "operation": "create",
+          "description": "Create DeliveryChargeDisplay component that shows delivery charge calculation. Display 'Free Delivery' for within 5km or '₹50' for beyond 5km with explanatory text. Use deliveryCalculator utility."
+        },
+        {
+          "path": "frontend/src/pages/CheckoutPage.tsx",
+          "operation": "modify",
+          "description": "Integrate DeliveryChargeDisplay component in checkout page. Calculate and add delivery charge to order total based on customer address/pin code. Display breakdown showing subtotal, delivery charge, and final total."
+        },
+        {
+          "path": "frontend/src/pages/CartPage.tsx",
+          "operation": "modify",
+          "description": "Add preliminary delivery charge information to cart page indicating that delivery charges will be calculated at checkout based on location (5km threshold)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Design natural, earthy visual theme with green tones and botanical imagery reflecting nursery business",
+      "acceptanceCriteria": [
+        "Color palette uses natural green and earth tones",
+        "Typography is clean and readable",
+        "Layout incorporates botanical/garden aesthetic",
+        "Design feels cohesive across all pages"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Update global styles with natural green and earth tone color palette. Define CSS custom properties for primary greens (#2D5016, #4A7C2F, #6B9D3E), secondary earth tones (#8B7355, #A0826D), and background neutrals (#F5F5DC, #FAFAF0). Apply botanical-inspired styling to base elements."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Configure Tailwind theme with natural nursery color scheme. Add custom colors for primary (green shades), secondary (earth tones), accent (botanical), and neutral (cream/beige). Configure typography with clean, readable font families."
+        },
+        {
+          "path": "frontend/src/components/Layout.tsx",
+          "operation": "create",
+          "description": "Create Layout component wrapping all pages with consistent header, navigation, and footer. Include nursery logo from frontend/public/assets/generated/nursery-logo.dim_256x256.png in header. Apply botanical aesthetic with organic spacing and natural styling."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wrap all route components with Layout component to ensure cohesive design across all pages. Apply consistent spacing and botanical theme elements."
+        },
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "create",
+          "description": "Create home page featuring hero banner with generated hero-banner.dim_1200x400.png from frontend/public/assets/generated/hero-banner.dim_1200x400.png. Include welcome message, featured categories with icons, and call-to-action buttons for browsing products. Apply natural, botanical layout design."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for / (root path) linking to HomePage component as the landing page."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-22T08:12:46.880Z",
+  "summary": "The implementation covers most of the requested requirements including product catalog, cart functionality, search, order forms, payment methods, delivery charges, plant care tips, and a natural green design theme. However, some features like order tracking implementation details and complete Google Maps integration are not fully evident in the truncated diff.",
+  "missing_requirements": [
+    {
+      "id": "REQ-1",
+      "requirement": "Google Maps integration for location 'CHILKANA SULTANPUR'",
+      "reason": "AboutPage.tsx shows a button that opens Google Maps search but no embedded map integration is visible",
+      "evidence": [
+        "frontend/src/pages/AboutPage.tsx"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "requirement": "Order tracking accessible via order ID or customer mobile number",
+      "reason": "OrderTrackingPage is referenced in routing but the actual implementation showing tracking by order ID or mobile number is not visible in the truncated diff",
+      "evidence": [
+        "frontend/src/App.tsx"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "Social media icons (Facebook, Instagram, X/Twitter) in footer",
+      "reason": "Social media integration was explicitly listed in non-goals, but Layout.tsx imports social media icons (SiFacebook, SiInstagram, SiX)",
+      "evidence": [
+        "frontend/src/components/Layout.tsx"
+      ]
+    },
+    {
+      "description": "Theme switching capability (dark/light mode)",
+      "reason": "ThemeProvider with dark mode support was not requested in requirements but is implemented throughout the application",
+      "evidence": [
+        "frontend/src/App.tsx",
+        "frontend/src/index.css"
+      ]
+    },
+    {
+      "description": "Internet Identity authentication system",
+      "reason": "Authentication provider and hooks for Internet Identity login were not requested but are fully implemented",
+      "evidence": [
+        "frontend/src/hooks/useInternetIdentity.ts",
+        "frontend/src/main.tsx"
+      ]
+    }
+  ],
+  "confidence": 0.75,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/CartButton.tsx",
+    "frontend/src/components/CategoryFilter.tsx",
+    "frontend/src/components/DeliveryChargeDisplay.tsx",
+    "frontend/src/components/Layout.tsx",
+    "frontend/src/components/OrderForm.tsx",
+    "frontend/src/components/OrderStatusDisplay.tsx",
+    "frontend/src/components/PaymentMethodSelector.tsx",
+    "frontend/src/components/PlantCareInfo.tsx",
+    "frontend/src/components/ProductCard.tsx",
+    "frontend/src/components/SearchBar.tsx",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useCart.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/src/pages/AboutPage.tsx",
+    "frontend/src/pages/CartPage.tsx",
+    "frontend/src/pages/CheckoutPage.tsx",
+    "frontend/src/pages/HomePage.tsx",
+    "frontend/src/pages/OrderConfirmationPage.tsx",
+    "frontend/src/pages/OrderTrackingPage.tsx",
+    "frontend/src/pages/ProductDetailPage.tsx",
+    "frontend/src/pages/ProductsPage.tsx",
+    "frontend/src/pages/SearchResultsPage.tsx",
+    "frontend/src/utils/deliveryCalculator.ts",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}
